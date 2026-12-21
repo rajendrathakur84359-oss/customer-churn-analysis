@@ -1,0 +1,2 @@
+customers,churned_customers,churn_rate_pct,monthly_revenue_inr,monthly_revenue_lost_to_churn_inr,avg_tenure_churned_months,avg_tenure_retained_months
+8000,1701,21.3,5482945,1619865,17.3,22.4
