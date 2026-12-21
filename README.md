@@ -40,3 +40,14 @@ pip install pandas numpy matplotlib openpyxl
 python generate_data.py
 python analysis.py
 ```
+
+## Visuals
+
+![Churn by contract](outputs/charts/01_churn_by_contract.png)
+
+![Churn by tenure](outputs/charts/02_churn_by_tenure.png)
+
+![Churn by support tickets](outputs/charts/03_churn_by_tickets.png)
+
+![Revenue at risk](outputs/charts/04_revenue_at_risk.png)
+
